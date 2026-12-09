@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Guide — Deposit, Withdrawal, Account & Bonus (Full Guide)</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- Intro animation -->
+<div class="intro" id="intro">
+  <h1>Guide <span class="dot"></span></h1>
+  <div class="intro-bar"><span></span></div>
+</div>
+
+<!-- Scroll progress -->
+<div class="progress" id="progress"></div>
+
+<!-- Header -->
+<header id="header">
+  <nav class="nav">
+    <a href="#home" class="logo"><span class="logo-dot"></span> Guide.</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#deposit">Deposit</a></li>
+      <li><a href="#withdrawal">Withdrawal</a></li>
+      <li><a href="#account">Account Problem</a></li>
+      <li><a href="#bonus">Bonus Tips</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="https://kizo-9-complain-page.vercel.app/#start" target="_blank" rel="noopener noreferrer" class="btn small">Get Nase</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <svg class="ic" viewBox="0 0 24 24" fill="none">
+          <path class="bar bar-top" d="M4 6H20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path class="bar bar-mid" d="M4 12H20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path class="bar bar-bot" d="M4 18H20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero: centered — everything visible without scrolling -->
+<section class="hero" id="home">
+  <div class="hero-inner" id="heroInner">
+    <span class="eyebrow">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V9C12 6.79086 13.79086 5 16 5H19C20.10457 5 21 5.89543 21 7V15C21 16.10457 20.10457 17 19 17H16C15.35971 17 14.64029 17.35971 14 18L12 20ZM12 20V9C12 6.79086 10.20914 5 8 5H5C3.89543 5 3 5.89543 3 7V15C3 16.10457 3.89543 17 5 17H8C8.64029 17 9.35971 17.35971 10 18L12 20Z"/></svg>
+      Full Guide · Step by Step
+    </span>
+    <h2>Everything in Simple Words — <span class="hl">All in One Place</span></h2>
+    <div class="hero-cta">
+      <a href="https://kizo-9-complain-page.vercel.app/#start" target="_blank" rel="noopener noreferrer" class="btn">
+        Get Nase
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17L19 12L14 7M19 12H5"/></svg>
+      </a>
+      <a href="#faq" class="btn ghost">View FAQ</a>
+    </div>
+    <div class="hero-chips">
+      <span class="chip"><svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12L10 16L18 8"/></svg> Instant Deposit</span>
+      <span class="chip"><svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12L10 16L18 8"/></svg> 24–48h Withdrawal</span>
+      <span class="chip"><svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12L10 16L18 8"/></svg> KYC Help</span>
+      <span class="chip"><svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12L10 16L18 8"/></svg> Bonus Tips</span>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="mouse"></div>
+    SCROLL
+  </div>
+</section>
+
+<div class="wrap" id="start">
+
+  <!-- Quick nav -->
+  <div class="quick">
+    <a href="#deposit" class="q-card reveal">
+      <div class="q-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14L12 19L17 14M12 19V5"/></svg></div>
+      <h4>Deposit</h4><p>How to add money</p>
+      <span class="arrow">Open <svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17L19 12L14 7M19 12H5"/></svg></span>
+    </a>
+    <a href="#withdrawal" class="q-card reveal d1">
+      <div class="q-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10L12 5L7 10M12 5V19"/></svg></div>
+      <h4>Withdrawal</h4><p>How to withdraw money</p>
+      <span class="arrow">Open <svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17L19 12L14 7M19 12H5"/></svg></span>
+    </a>
+    <a href="#account" class="q-card reveal d2">
+      <div class="q-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3H18C19.10457 3 20 3.89543 20 5V10C20 15.5 16.5 19 12 21C7.5 19 4 15.5 4 10V5C4 3.89543 4.89543 3 6 3H12Z"/></svg></div>
+      <h4>Account Problem</h4><p>Fix for every issue</p>
+      <span class="arrow">Open <svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17L19 12L14 7M19 12H5"/></svg></span>
+    </a>
+    <a href="#bonus" class="q-card reveal d3">
+      <div class="q-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9C3 7.89543 3.89543 7 5 7H19C20.10457 7 21 7.89543 21 9C21 10.10457 20.10457 11 19 11H5C3.89543 11 3 10.10457 3 9ZM5 11V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V11M12 7H9C7 7 6 6 6 5C6 3 8 3 9 4L12 7ZM12 7H15C17 7 18 6 18 5C18 3 16 3 15 4L12 7ZM12 7V21"/></svg></div>
+      <h4>Bonus Tips</h4><p>Get extra benefits</p>
+      <span class="arrow">Open <svg class="ic ic-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17L19 12L14 7M19 12H5"/></svg></span>
+    </a>
+  </div>
+
+  <!-- ============ 1. DEPOSIT ============ -->
+  <section class="block" id="deposit">
+    <div class="section-head reveal">
+      <span class="badge">01 · Deposit</span>
+      <h3>How to Deposit — Full Detail</h3>
+      <p>Adding money to your account is very easy. Follow the steps below in order — it will be done in 2 minutes.</p>
+    </div>
+
+    <div class="card reveal">
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V7C19 5.89543 18.10457 5 17 5H15M9 5V4C9 3.44772 9.44772 3 10 3H14C14.55228 3 15 3.44772 15 4V5M9 5V6C9 6.55228 9.44772 7 10 7H14C14.55228 7 15 6.55228 15 6V5M9 12H9.01M9 16H9.01M12 12H15M12 16H15"/></svg></span> Step-by-Step Process</h4>
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h5>Open the App / Website and Log In</h5><p>First, log in with your registered mobile/email. If you are here for the first time, tap "Sign Up" and create a new account.</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h5>Click the "Deposit" / "Add Funds" Button</h5><p>You will find a blue "Deposit" button on the home page or dashboard — usually at the top or in the bottom menu.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h5>Choose a Payment Method</h5><p>UPI, Net Banking, Debit/Credit Card or Wallet — whichever is easiest for you. (Check timing and limits in the table below.)</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h5>Enter the Amount</h5><p>You can deposit a minimum of ₹100. If you want a bonus, make sure to apply the promo code here (see the Bonus Tips section).</p></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-body"><h5>Confirm the Payment</h5><p>Enter your UPI PIN / OTP and complete the payment. <strong>Always take a screenshot</strong> — it may be needed later.</p></div></div>
+      <div class="step"><div class="step-num">6</div><div class="step-body"><h5>Check Your Balance</h5><p>After payment, check whether the balance has updated on your dashboard. Usually it reflects <strong>instantly</strong>, sometimes it can take 10–15 minutes.</p></div></div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7C3 5.89543 3.89543 5 5 5H19C20.10457 5 21 5.89543 21 7V17C21 18.10457 20.10457 19 19 19H5C3.89543 19 3 18.10457 3 17ZM3 9H21M7 15H11"/></svg></span> Payment Methods — Timing & Limits</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>Time</th><th>Min Amount</th><th>Fee</th></tr></thead>
+          <tbody>
+            <tr><td>UPI (GPay/PhonePe/Paytm)</td><td class="ok">Instant</td><td>₹100</td><td>Free</td></tr>
+            <tr><td>Net Banking</td><td class="ok">Instant</td><td>₹100</td><td>Free</td></tr>
+            <tr><td>Debit / Credit Card</td><td class="ok">Instant</td><td>₹100</td><td>0–2%</td></tr>
+            <tr><td>Wallet (Paytm etc.)</td><td class="ok">Instant</td><td>₹100</td><td>Free</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span> Common Deposit Problems & Solutions</h4>
+      <ul class="ps-list">
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Money debited but balance not updated</strong><span>Wait 10–15 minutes. If it still doesn't appear, contact support with your transaction ID / UTR number — it is usually resolved within 30 minutes.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>UPI payment failed</strong><span>Check your bank app — if it shows "declined", the money will be auto-refunded within 24–48 hours. Then try again.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Wrong amount transferred</strong><span>Send the screenshot + transaction ID to support immediately. With correct details, it is adjusted within 24 hours.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>"Minimum amount" error is showing</strong><span>The amount is less than ₹100. Deposit at least ₹100.</span></span></li>
+      </ul>
+
+      <div class="tip">
+        <div class="bulb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15V16C15 17.10457 14.10457 18 13 18H11C9.89543 18 9 17.10457 9 16V15C9 13.5 6 11.5 6 9C6 5.68629 8.68629 3 12 3C15.31371 3 18 5.68629 18 9C18 11.5 15 13.5 15 15ZM9 21H15"/></svg></div>
+        <div class="t-txt"><strong>Pro Tips — Before Depositing</strong>
+        <p>1) Always pay from <strong>your own registered account</strong> (never someone else's UPI). 2) Keep a <strong>screenshot</strong> of every transaction. 3) If you want a bonus, copy the promo code before depositing. 4) Avoid busy times (match days) — transact at a relaxed hour.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. WITHDRAWAL ============ -->
+  <section class="block" id="withdrawal">
+    <div class="section-head reveal">
+      <span class="badge">02 · Withdrawal</span>
+      <h3>The Complete Withdrawal Process</h3>
+      <p>Want to take your winnings to your bank? Just make sure KYC is complete — everything else is step by step below.</p>
+    </div>
+
+    <div class="card reveal">
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V7C19 5.89543 18.10457 5 17 5H15M9 5V4C9 3.44772 9.44772 3 10 3H14C14.55228 3 15 3.44772 15 4V5M9 5V6C9 6.55228 9.44772 7 10 7H14C14.55228 7 15 6.55228 15 6V5M9 12H9.01M9 16H9.01M12 12H15M12 16H15"/></svg></span> Step-by-Step Process</h4>
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h5>Click "Withdraw" from the Dashboard</h5><p>Look for the "Withdraw" or "Cash Out" button on the home page — usually right next to Deposit.</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h5>Choose a Withdrawal Method</h5><p>UPI or Bank Transfer (IMPS/NEFT) — UPI is the fastest, bank transfer is more reliable.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h5>Fill in Bank / UPI Details</h5><p>Enter your account number, IFSC code or UPI ID carefully. <strong>Double-check before submitting</strong> — money will not reach if details are wrong.</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h5>Enter the Amount</h5><p>You can withdraw from a minimum of ₹500. Do not enter more than your available balance.</p></div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-body"><h5>Verify KYC</h5><p>On your first withdrawal, OTP / KYC verification will be required — upload Aadhaar/PAN if you haven't already.</p></div></div>
+      <div class="step"><div class="step-num">6</div><div class="step-body"><h5>Submit the Request and Wait</h5><p>The status moves from "Pending → Processing → Paid". The money goes straight to your registered bank account.</p></div></div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM12 7V12H17"/></svg></span> Withdrawal Timing & Limits</h4>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>Min Amount</th><th>Time</th><th>Fee</th></tr></thead>
+          <tbody>
+            <tr><td>UPI</td><td>₹500</td><td class="ok">0–6 hours</td><td>Free</td></tr>
+            <tr><td>Bank Transfer (IMPS)</td><td>₹500</td><td class="ok">24–48 hours</td><td>Free</td></tr>
+            <tr><td>Bank Transfer (NEFT)</td><td>₹500</td><td>24–72 hours</td><td>Free</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span> Common Withdrawal Problems & Solutions</h4>
+      <ul class="ps-list">
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Request stuck at "Pending"</strong><span>Wait 24 hours first (during working hours). Then open a support ticket with your transaction ID — it gets processed on priority.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>KYC mismatch error</strong><span>Your bank account name and KYC name must match. Fix the name/DOB and verify again.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Entered wrong IFSC / UPI ID</strong><span>Inform support immediately before processing — it can be cancelled and redone with correct details.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>"Bonus wagering pending" message</strong><span>The bonus amount is not unlocked yet. See the wagering guide in the Bonus Tips section — complete it, then withdraw.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Amount below the minimum</strong><span>Withdraw at least ₹500, or deposit first to increase your balance.</span></span></li>
+      </ul>
+
+      <div class="tip">
+        <div class="bulb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15V16C15 17.10457 14.10457 18 13 18H11C9.89543 18 9 17.10457 9 16V15C9 13.5 6 11.5 6 9C6 5.68629 8.68629 3 12 3C15.31371 3 18 5.68629 18 9C18 11.5 15 13.5 15 15ZM9 21H15"/></svg></div>
+        <div class="t-txt"><strong>Pro Tips — Before Withdrawing</strong>
+        <p>1) Complete <strong>KYC</strong> first — otherwise every withdrawal will be delayed. 2) Stick to one withdrawal method (UPI), it builds trust. 3) Make requests on <strong>weekdays (Mon–Fri)</strong> — banking is slower on weekends. 4) Never share your password or OTP — support will never ask for an OTP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. ACCOUNT PROBLEM ============ -->
+  <section class="block" id="account">
+    <div class="section-head reveal">
+      <span class="badge">03 · Account Problem</span>
+      <h3>Solutions for Account Problems</h3>
+      <p>From login issues to KYC — a point-to-point solution for every common problem is given below.</p>
+    </div>
+
+    <div class="card reveal">
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11C4 9.89543 4.89543 9 6 9H18C19.10457 9 20 9.89543 20 11V19C20 20.10457 19.10457 21 18 21H6C4.89543 21 4 20.10457 4 19ZM11 15C11 15.55228 11.44772 16 12 16C12.55228 16 13 15.55228 13 15C13 14.44772 12.55228 14 12 14C11.44772 14 11 14.44772 11 15ZM8 9V7C8 4.79086 9.79086 3 12 3C14.20914 3 16 4.79086 16 7V9"/></svg></span> Problem 1 — Cannot Log In</h4>
+      <div class="grid-2">
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12L21 3M3 16C3 18.76142 5.23858 21 8 21C10.76142 21 13 18.76142 13 16C13 13.23858 10.76142 11 8 11C5.23858 11 3 13.23858 3 16ZM16 8L18 10M19 5L21 7"/></svg> Forgot Password</h5><p>Click "Forgot Password" on the login page → an OTP will arrive on your registered mobile/email → set a new password. <strong>Strong password:</strong> 8+ characters with letter + number + symbol.</p></div>
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5C7 3.89543 7.89543 3 9 3H15C16.10457 3 17 3.89543 17 5V19C17 20.10457 16.10457 21 15 21H9C7.89543 21 7 20.10457 7 19Z"/></svg> OTP Not Arriving</h5><ul><li>Check your network / toggle airplane mode</li><li>Look in the "Promotions" folder of your SMS inbox</li><li>Your registered number must have active balance/validity</li><li>Try "Resend OTP" after 5 minutes</li></ul></div>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7C3 5.89543 3.89543 5 5 5H19C20.10457 5 21 5.89543 21 7V17C21 18.10457 20.10457 19 19 19H5C3.89543 19 3 18.10457 3 17ZM15 11H18M14 15H18M8 11C8 12.10457 8.89543 13 10 13C11.10457 13 12 12.10457 12 11C12 9.89543 11.10457 9 10 9C8.89543 9 8 9.89543 8 11ZM7 19C7 17.89543 8.34315 17 10 17C11.65685 17 13 17.89543 13 19"/></svg></span> Problem 2 — KYC Pending / Rejected</h4>
+      <div class="grid-2">
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H7C5.89543 3 5 3.89543 5 5V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V9M13 3L19 9M13 3V7C13 8.10457 13.89543 9 15 9H19M9 13H15M9 17H15"/></svg> How to Complete KYC</h5><ul><li>Open Profile → "KYC Verification"</li><li>Upload a <strong>clear photo</strong> of Aadhaar / PAN (text must be readable)</li><li>If a selfie is asked for, take it in good lighting</li><li>Submit — verification takes 12–24 hours</li></ul></div>
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 9L15 15M15 9L9 15"/></svg> KYC Got Rejected</h5><ul><li>Photo must not be blurred or cut — take it again</li><li>Write name and DOB <strong>exactly as on the ID</strong></li><li>The document must not be expired</li><li>If rejected 2–3 times, talk to support</li></ul></div>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7H19C20.10457 7 21 7.89543 21 9V12C19.89543 11.44772 18.55228 11.89543 18 13C17.68524 13.62951 17.68524 14.37049 18 15C18.55228 16.10457 19.89543 16.55228 21 16V19C21 20.10457 20.10457 21 19 21H9C7.89543 21 7 20.10457 7 19V16C5.89543 16.55228 4.55228 16.10457 4 15C3.68524 14.37049 3.68524 13.62951 4 13C4.55228 11.89543 5.89543 11.44772 7 12V9C7 7.89543 7.89543 7 9 7H12C11.44772 5.89543 11.89543 4.55228 13 4C13.62951 3.68524 14.37049 3.68524 15 4C16.10457 4.55228 16.55228 5.89543 16 7Z"/></svg></span> Problem 3 — Other Common Issues</h4>
+      <ul class="ps-list">
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Account shows locked / blocked</strong><span>After 3 wrong password attempts the account locks for 30 minutes. Wait it out or unlock via "Forgot Password". If locked for suspicious activity, contact support with your ID proof.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Want to change registered mobile / email</strong><span>Profile Settings → "Change Contact" → OTP on the old number + verify the new detail → support approval. This step exists for your security.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Transaction failed but money debited from bank</strong><span>Send a screenshot of your bank statement + transaction ID to support. The reversal usually happens within <strong>24–48 hours</strong>, worst case 5 working days.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>You suspect your account is hacked</strong><span>Change your password immediately → end sessions on all logged-in devices → tell support marking it "urgent security". Never share your password/OTP on a call.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Bonus not credited</strong><span>Check whether the code was applied at deposit → whether the bonus has expired → whether wagering is active. If it's still missing, open a support ticket with a screenshot.</span></span></li>
+      </ul>
+
+      <div class="tip">
+        <div class="bulb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15V16C15 17.10457 14.10457 18 13 18H11C9.89543 18 9 17.10457 9 16V15C9 13.5 6 11.5 6 9C6 5.68629 8.68629 3 12 3C15.31371 3 18 5.68629 18 9C18 11.5 15 13.5 15 15ZM9 21H15"/></svg></div>
+        <div class="t-txt"><strong>Keep These Ready When You Message Support</strong>
+        <p>1) Registered mobile/email, 2) User ID, 3) Transaction ID (if payment-related), 4) Exact time + screenshot, 5) The problem in 2 lines. With these details you will get an answer in <strong>5 minutes</strong>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. BONUS TIPS ============ -->
+  <section class="block" id="bonus">
+    <div class="section-head reveal">
+      <span class="badge">04 · Bonus Tips</span>
+      <h3>Bonus Tips — Play Smart, Earn More</h3>
+      <p>A bonus is no small thing — used right it gives extra money, used wrong it causes trouble. Understand it fully here.</p>
+    </div>
+
+    <div class="card reveal">
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9C3 7.89543 3.89543 7 5 7H19C20.10457 7 21 7.89543 21 9C21 10.10457 20.10457 11 19 11H5C3.89543 11 3 10.10457 3 9ZM5 11V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V11M12 7H9C7 7 6 6 6 5C6 3 8 3 9 4L12 7ZM12 7H15C17 7 18 6 18 5C18 3 16 3 15 4L12 7ZM12 7V21"/></svg></span> How to Claim a Bonus — 4 Steps</h4>
+      <div class="step"><div class="step-num">1</div><div class="step-body"><h5>Copy the Code</h5><p>Copy the welcome code given below, or grab the latest code from the offers page.</p></div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-body"><h5>Apply It During Deposit</h5><p>Paste the code in the "Promo Code" box on the deposit page — <strong>before</strong> paying.</p></div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-body"><h5>Check the Terms</h5><p>Always read the wagering requirement, expiry date and eligible games (explained below).</p></div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-body"><h5>Complete Wagering, Then Withdraw</h5><p>Only withdraw once the bonus moves from "locked" to "unlocked" — otherwise the bonus may be cancelled.</p></div></div>
+
+      <div class="code-box">
+        <div>
+          <div class="code" id="bonusCode">WELCOME50</div>
+          <div class="code-meta">Sample welcome code — copy it and apply it on deposit</div>
+        </div>
+        <button class="btn small" id="copyBtn">Copy Code</button>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17H17C18.10457 17 19 16.10457 19 15V5C19 3.89543 18.10457 3 17 3H7C5.89543 3 5 3.89543 5 5V19M7 17C5.89543 17 5 17.89543 5 19C5 20.10457 5.89543 21 7 21M7 21H15C16.10457 21 17 20.10457 17 19V17"/></svg></span> Bonus Types — What You Can Get</h4>
+      <div class="grid-2">
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9C3 7.89543 3.89543 7 5 7H19C20.10457 7 21 7.89543 21 9C21 10.10457 20.10457 11 19 11H5C3.89543 11 3 10.10457 3 9ZM5 11V19C5 20.10457 5.89543 21 7 21H17C18.10457 21 19 20.10457 19 19V11M12 7H9C7 7 6 6 6 5C6 3 8 3 9 4L12 7ZM12 7H15C17 7 18 6 18 5C18 3 16 3 15 4L12 7ZM12 7V21"/></svg> Welcome Bonus</h5><p>Given on your first deposit (e.g., 100% match — ₹500 extra on a ₹500 deposit). Available only once.</p></div>
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5C4 3.89543 4.89543 3 6 3H18C19.10457 3 20 3.89543 20 5V19C20 20.10457 19.10457 21 18 21H6C4.89543 21 4 20.10457 4 19ZM8 12H8.01M12 12H12.01M8 16H8.01M12 16H12.01M8 8H16M16 12V16"/></svg> Deposit Bonus / Reload</h5><p>Extra percentage on weekly/monthly deposits. Best for regular players.</p></div>
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM8 12L11 15L16 9"/></svg> Cashback</h5><p>A % of your loss comes back (5–20%). Less risk, guaranteed benefit.</p></div>
+        <div class="mini"><h5><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L14.5 8.5L20.5 9.3L16.1 13.4L17.2 19.4L12 16.5L6.8 19.4L7.9 13.4L3.5 9.3L9.5 8.5L12 3Z"/></svg> Loyalty / Free Rewards</h5><p>Stay active and get free spins, free bets or points that convert into rewards.</p></div>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5C4 3.89543 4.89543 3 6 3H18C19.10457 3 20 3.89543 20 5V19C20 20.10457 19.10457 21 18 21H6C4.89543 21 4 20.10457 4 19ZM8 12H8.01M12 12H12.01M8 16H8.01M12 16H12.01M8 8H16M16 12V16"/></svg></span> What Is Wagering — In Simple Words</h4>
+      <div class="mini" style="margin-top:12px">
+        <p><strong>Wagering = how much you must bet before you can withdraw the bonus.</strong></p>
+        <ul>
+          <li>Example: Bonus <strong>₹100</strong>, Wagering <strong>10x</strong> → you must first bet <strong>₹1,000</strong>.</li>
+          <li>Once wagering is complete, the bonus + winnings unlock for withdrawal.</li>
+          <li>The lower the wagering, the easier the bonus — <strong>5x–10x bonuses are the best</strong>.</li>
+        </ul>
+      </div>
+
+      <h4 class="card-title"><span class="ic-box"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C3 16.97056 7.02944 21 12 21C16.97056 21 21 16.97056 21 12C21 7.02944 16.97056 3 12 3C7.02944 3 3 7.02944 3 12ZM9 9L15 15M15 9L9 15"/></svg></span> Never Make These Mistakes</h4>
+      <ul class="ps-list">
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Not reading the terms</strong><span>Missing the expiry (e.g., 7 days), max bet limit and eligible games = wasted bonus. Always spend 2 minutes reading the "Terms & Conditions".</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Not completing wagering before expiry</strong><span>The bonus must be used within 7 days of being credited. Note the date on your calendar.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Crossing the max bet limit</strong><span>Every bet has a limit (e.g., ₹100). Betting more can get the bonus cancelled.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Wagering on the wrong games</strong><span>Some games count 100%, some only 10% or 0%. Always check the eligible games list.</span></span></li>
+        <li><span class="sign"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.72756 4.99226L20.72756 16.99226C21.50532 18.32557 20.54358 20 19 20L5 20C3.45642 20 2.49468 18.32557 3.27244 16.99226L10.27244 4.99226C11.0442 3.66925 12.9558 3.66925 13.72756 4.99226ZM12 9V13M12 16H12.01"/></svg></span><span class="txt"><strong>Using more than one bonus at once</strong><span>Usually only one bonus can be active at a time. Finish the first, then take a new one.</span></span></li>
+      </ul>
+
+      <div class="tip">
+        <div class="bulb"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 15V16C15 17.10457 14.10457 18 13 18H11C9.89543 18 9 17.10457 9 16V15C9 13.5 6 11.5 6 9C6 5.68629 8.68629 3 12 3C15.31371 3 18 5.68629 18 9C18 11.5 15 13.5 15 15ZM9 21H15"/></svg></div>
+        <div class="t-txt"><strong>Smart Bonus Strategy</strong>
+        <p>1) Start with small bonuses (₹100–500) — lower wagering, faster unlock. 2) Check the offers page <strong>weekly</strong>. 3) Keep notifications on — don't miss limited-time codes. 4) Once wagering is 80% done, bet bigger; keep it small at the start. 5) Think about withdrawal the moment it unlocks — don't lose the bonus by re-betting out of greed.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. FAQ ============ -->
+  <section class="block" id="faq">
+    <div class="section-head reveal">
+      <span class="badge">05 · FAQ</span>
+      <h3>FAQ — Frequently Asked Questions</h3>
+      <p>Short questions, straight answers. Click any one to open it.</p>
+    </div>
+
+    <div class="reveal">
+      <div class="faq-item">
+        <div class="faq-q">How long does a deposit take to reflect? <span class="plus">+</span></div>
+        <div class="faq-a">Deposits via UPI, Net Banking and Card are <strong>instant</strong>. Sometimes it can take 10–15 minutes because of the bank. If it still hasn't arrived after 15 minutes, contact support with your transaction ID.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How long does a withdrawal take? <span class="plus">+</span></div>
+        <div class="faq-a">UPI withdrawals take <strong>0–6 hours</strong>, bank transfers <strong>24–48 hours</strong>. The first withdrawal request takes a little longer due to KYC verification — so complete KYC in advance.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I complete KYC? <span class="plus">+</span></div>
+        <div class="faq-a">Profile → KYC Verification → upload a clear photo of Aadhaar/PAN + a selfie. Write your name and date of birth exactly as on the ID. It gets verified in 12–24 hours; after that withdrawal becomes easy.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I claim a bonus? <span class="plus">+</span></div>
+        <div class="faq-a">Copy the code from the offers page → paste it in the "Promo Code" box on the Deposit page → confirm the payment. The bonus will be credited instantly or shortly after. Always complete the wagering requirement before withdrawing.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Money was debited but the balance didn't come? <span class="plus">+</span></div>
+        <div class="faq-a">First wait 10–15 minutes. Then send a screenshot of your bank statement + transaction ID (UTR) to support. If the payment was successful, the balance is credited within 30 minutes–24 hours.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">When is support available? <span class="plus">+</span></div>
+        <div class="faq-a">Live chat and email are available <strong>24×7</strong>. Chat is best for urgent withdrawal/payment issues — don't forget to include your user ID, transaction ID and exact time in the message for a faster answer.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner reveal">
+    <h3>Everything Clear? Let's Go!
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12L11 8C13 4 17 3 21 3C21 7 20 11 16 13L12 15ZM9 12H5C5 10 6 8 8 8H11M12 15V19C14 19 16 18 16 16V13M3 21C4 21 7 21 8 20C9.10457 18.89543 9.10457 17.10457 8 16C6.89543 14.89543 5.10457 14.89543 4 16C3 17 3 20 3 21Z"/></svg>
+    </h3>
+    <p>You've read the guide — now tap Get Nase, deposit, and play smart with bonuses. If you have any doubts, check the FAQ or ask support.</p>
+    <a href="#home" class="btn">Get Nase — Back to Top</a>
+  </div>
+
+</div><!-- /wrap -->
+
+<!-- Floating section dots -->
+<div class="dots" id="dots">
+  <button data-target="home" data-label="Home" class="active" aria-label="Home"></button>
+  <button data-target="deposit" data-label="Deposit" aria-label="Deposit"></button>
+  <button data-target="withdrawal" data-label="Withdrawal" aria-label="Withdrawal"></button>
+  <button data-target="account" data-label="Account" aria-label="Account"></button>
+  <button data-target="bonus" data-label="Bonus" aria-label="Bonus"></button>
+  <button data-target="faq" data-label="FAQ" aria-label="FAQ"></button>
+</div>
+
+<!-- Back to top -->
+<button class="top-btn" id="topBtn" aria-label="Back to top">
+  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10L12 5L7 10M12 5V19"/></svg>
+</button>
+
+<!-- Toast -->
+<div class="toast" id="toast">
+  <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12L10 16L18 8"/></svg>
+  <span id="toastMsg">Code copied!</span>
+</div>
+
+<footer>
+  <div class="f-links">
+    <a href="#deposit">Deposit</a>
+    <a href="#withdrawal">Withdrawal</a>
+    <a href="#account">Account Problem</a>
+    <a href="#bonus">Bonus Tips</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  © 2026 Guide — Simple, Clean & Helpful · Light Mode Only
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
